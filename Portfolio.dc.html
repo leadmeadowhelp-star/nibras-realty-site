@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+html{background:#0A0A0B}
+</style>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Portfolio — Nibras Group</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two decades of delivered work — government townships, defence housing, luxury residences, hospitals, schools, interiors and electrical infrastructure across NCR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;background:#0A0A0B}
+body{margin:0;background:#0A0A0B;color:#F2EFE9;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#C9A24B;color:#0A0A0B}
+[data-rail]::-webkit-scrollbar{display:none}
+body::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");background-size:150px 150px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes modalUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes maskUp{to{transform:translateY(0)}}
+@keyframes fadeSoft{to{opacity:1}}
+@keyframes ruleDraw{to{transform:scaleX(1)}}
+@keyframes ruleDrawY{to{transform:scaleY(1)}}
+@keyframes drawLine{to{stroke-dashoffset:0}}
+@keyframes lightsOn{to{fill-opacity:.8}}
+.nb-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:drawLine 2.4s cubic-bezier(.4,0,.2,1) forwards}
+.nb-lit{fill-opacity:0;animation:lightsOn .7s ease forwards}
+@media (prefers-reduced-motion: reduce){.nb-draw{animation:none !important;stroke-dashoffset:0 !important}.nb-lit{animation:none !important;fill-opacity:.8 !important}}
+@keyframes heroZoom{from{transform:scale(1.14)}to{transform:scale(1.03)}}
+@keyframes scrollPulse{0%,100%{transform:scaleY(.25);opacity:.35}50%{transform:scaleY(1);opacity:1}}
+@keyframes arrowDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@media (prefers-reduced-motion: reduce){[data-anim]{animation:none !important;transform:none !important;opacity:1 !important}}
+@media (max-width: 767px){
+.m-hero{height:100svh !important}
+.m-micro{font-size:10px !important}
+.m-tight{letter-spacing:.14em !important}
+.m-tabbar::after{content:"";position:absolute;top:1px;right:0;bottom:1px;width:44px;background:linear-gradient(90deg,rgba(10,10,11,0),rgba(10,10,11,.94) 78%);pointer-events:none}
+.m-tabrail{padding-right:52px !important;scrollbar-width:none !important}
+.m-tabrail::-webkit-scrollbar{display:none}
+.m-tabchip{min-height:44px !important}
+.m-modal-panel{max-height:90vh !important;max-height:90svh !important;overflow-y:auto !important}
+.m-modal-close::after{content:"";position:absolute;inset:-6px}
+.m-cta{padding-top:16px !important;padding-bottom:16px !important}
+input,select,textarea{font-size:16px !important}
+}
+</style>
+</helmet>
+<div data-screen-label="Portfolio" style="background:#0A0A0B;color:#F2EFE9;min-height:100vh">
+<dc-import name="Nav" active="portfolio" hint-size="100%,0px"></dc-import>
+
+<!-- ============ HERO — INK SKYLINE (VIDEO) ============ -->
+<section class="m-hero" style="position:relative;height:100vh;min-height:540px;overflow:hidden;background:#0A0A0B">
+  <video id="nb-vid" autoplay muted playsinline preload="auto" src="videos/skyline-ink.mp4" aria-label="Gold ink draws a skyline on an empty black canvas, no hand visible" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;background:#0A0A0B"></video>
+  <div style="position:absolute;bottom:30px;left:50%;transform:translateX(-50%)">
+    <a href="#register" aria-label="Scroll to the register" style="width:54px;height:54px;border:1px solid rgba(201,162,75,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#C9A24B;font-size:18px;text-decoration:none;background:rgba(10,10,11,.4);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:arrowDrift 2.8s ease-in-out infinite;transition:background .35s ease,color .35s ease" style-hover="background:#C9A24B;color:#0A0A0B">↓</a>
+  </div>
+</section>
+
+<!-- ============ REGISTER HEAD ============ -->
+<section id="register" style="position:relative;background:#0A0A0B">
+  <div style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,110px) clamp(20px,4vw,48px) clamp(52px,7vw,84px);box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px">
+    <div>
+      <div data-reveal style="display:flex;align-items:center;gap:16px">
+        <span style="width:56px;height:1px;background:#C9A24B;display:block"></span>
+        <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">THE GROUP&rsquo;S WORK · 2001 — 2026</span>
+      </div>
+      <h1 data-reveal data-reveal-delay="100" style="margin:24px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,5.2vw,76px);line-height:1.05;max-width:12em">We build what we <em style="color:#C9A24B;font-weight:500">drew.</em></h1>
+      <p data-reveal data-reveal-delay="200" style="margin:20px 0 0;max-width:520px;font-size:15.5px;line-height:1.8;color:rgba(242,239,233,.66);font-weight:300">Nineteen entries on the register — every one drawn, built, audited and handed over. For the Government of India, the Armed Forces and NCR&rsquo;s leading developers.</p>
+    </div>
+    <div data-reveal data-reveal-delay="280" style="text-align:right">
+      <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.26em;color:rgba(201,162,75,.7)">AS DRAWN → AS DELIVERED</div>
+      <div style="margin-top:12px;font-family:'Cormorant Garamond',serif;font-size:clamp(34px,3.4vw,50px);line-height:1;color:#C9A24B"><span data-count="19">19</span></div>
+      <div class="m-micro" style="margin-top:8px;font-size:9px;letter-spacing:.3em;color:rgba(242,239,233,.5);font-weight:500">PROJECTS ON RECORD</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STICKY TABS ============ -->
+<div class="m-tabbar" style="position:sticky;top:{{ tabTop }};z-index:700;background:rgba(10,10,11,.96);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);transition:top .65s cubic-bezier(.22,.61,.21,1);border-top:1px solid rgba(242,239,233,.06);border-bottom:1px solid rgba(242,239,233,.09)">
+  <div data-rail class="m-tabrail" style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,48px);display:flex;gap:clamp(18px,3vw,40px);overflow-x:auto;scrollbar-width:none;box-sizing:border-box">
+    <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+      <button onClick="{{ t.onSelect }}" class="m-tabchip" style="background:none;border:none;border-bottom:1px solid {{ t.border }};color:{{ t.color }};font-family:'Hanken Grotesk',sans-serif;font-size:10.5px;letter-spacing:.26em;font-weight:600;padding:22px 2px 20px;cursor:pointer;white-space:nowrap;transition:color .3s ease,border-color .3s ease" style-hover="color:#C9A24B">{{ t.label }}<span style="margin-left:9px;font-family:'Cormorant Garamond',serif;font-size:13px;color:{{ t.countColor }};letter-spacing:0">{{ t.count }}</span></button>
+    </sc-for>
+  </div>
+</div>
+
+<!-- ============ PROJECT GRID ============ -->
+<section style="max-width:1280px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(20px,4vw,48px) clamp(96px,12vw,150px);box-sizing:border-box">
+  <div ref="{{ gridRef }}" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px;transition:opacity .26s ease,transform .26s ease">
+    <sc-for list="{{ projects }}" as="p" hint-placeholder-count="6">
+      <div onClick="{{ p.onOpen }}" role="button" tabindex="0" aria-label="{{ p.name }}" style="cursor:pointer;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.22,.61,.21,1)" style-hover="transform:translateY(-5px)">
+        <div style="aspect-ratio:4/3;position:relative;overflow:hidden;background:{{ p.bg }};border:1px solid rgba(242,239,233,.12);box-sizing:border-box;transition:border-color .45s ease" style-hover="border-color:rgba(201,162,75,.55)">
+          <div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background-image:{{ p.bgImg }};background-size:cover;background-position:center;filter:grayscale(.35) sepia(.1) saturate(.92) contrast(1.05) brightness(.87);transition:transform 1.3s cubic-bezier(.22,.61,.21,1)" style-hover="transform:scale(1.055)"></div>
+          <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,10,.74),rgba(8,8,10,.08) 46%,transparent 62%),linear-gradient(180deg,rgba(8,8,10,.4),transparent 26%);pointer-events:none"></div>
+          <span class="m-micro" style="position:absolute;top:14px;left:16px;font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.22em;color:rgba(201,162,75,.85);pointer-events:none">{{ p.idx }}</span>
+          <span class="m-micro m-tight" style="position:absolute;top:14px;right:16px;font-size:8.5px;letter-spacing:.26em;color:rgba(242,239,233,.6);font-weight:500;pointer-events:none;text-align:right">{{ p.tag }}</span>
+          <span style="position:absolute;left:16px;bottom:13px;font-family:'Cormorant Garamond',serif;font-size:23px;color:#C9A24B;pointer-events:none;display:{{ p.valDisplay }}">{{ p.value }}</span>
+          <span class="m-micro m-tight" style="position:absolute;right:16px;bottom:16px;font-size:9px;letter-spacing:.24em;color:rgba(242,239,233,.6);font-weight:500;pointer-events:none">{{ p.locCaps }}</span>
+          <span class="m-micro" style="position:absolute;inset:0;display:{{ p.labelDisplay }};align-items:center;justify-content:center;font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.2em;color:rgba(201,162,75,.5);text-align:center;padding:0 18px;pointer-events:none">{{ p.img }}</span>
+          <span class="m-micro" style="position:absolute;top:44px;left:16px;font-family:ui-monospace,Menlo,monospace;font-size:8px;letter-spacing:.18em;color:rgba(201,162,75,.65);border:1px dashed rgba(201,162,75,.35);padding:5px 8px;display:{{ p.phDisplay }};pointer-events:none">PHOTO TO BE SUPPLIED</span>
+        </div>
+        <div style="padding:18px 2px 0">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px">
+            <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:24px;line-height:1.16;color:#F2EFE9;transition:color .35s ease" style-hover="color:#C9A24B">{{ p.name }}</h3>
+            <span style="font-size:15px;color:rgba(201,162,75,.7);flex:0 0 auto">→</span>
+          </div>
+          <div style="margin-top:10px;padding-top:12px;border-top:1px solid rgba(242,239,233,.08);font-size:11.5px;letter-spacing:.06em;line-height:1.6;color:rgba(242,239,233,.45);font-weight:300">{{ p.scope }}</div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ============ DETAIL MODAL ============ -->
+<sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:1200;background:rgba(5,5,6,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:center;padding:clamp(12px,4vw,48px);animation:fadeIn .3s ease;box-sizing:border-box">
+    <div onClick="{{ stopClick }}" role="dialog" aria-modal="true" aria-label="{{ sel.name }}" class="m-modal-panel" style="background:#121014;border:1px solid rgba(201,162,75,.32);max-width:860px;width:100%;max-height:88vh;overflow:auto;position:relative;animation:modalUp .4s cubic-bezier(.22,.61,.21,1)">
+      <button onClick="{{ closeModal }}" aria-label="Close" class="m-modal-close" style="position:absolute;top:14px;right:14px;z-index:2;width:40px;height:40px;background:rgba(10,10,11,.6);border:1px solid rgba(242,239,233,.2);color:#F2EFE9;font-size:19px;font-weight:300;cursor:pointer;transition:all .3s ease" style-hover="border-color:#C9A24B;color:#C9A24B">×</button>
+      <div style="aspect-ratio:21/9;position:relative;overflow:hidden;background:{{ sel.bg }};display:flex;align-items:center;justify-content:center">
+        <div style="position:absolute;inset:0;background:repeating-linear-gradient(105deg,rgba(201,162,75,.035) 0 1px,transparent 1px 28px)"></div>
+        <div role="img" aria-label="{{ sel.alt }}" style="position:absolute;inset:0;background-image:{{ sel.bgImg }};background-size:cover;background-position:center;filter:grayscale(.28) sepia(.08) saturate(.95) contrast(1.05) brightness(.9)"></div>
+        <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,16,20,.5),transparent 40%);display:{{ sel.imgDisplay }}"></div>
+        <span class="m-micro" style="position:relative;font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.55);text-align:center;padding:0 24px;display:{{ sel.labelDisplay }}">{{ sel.img }}</span>
+      </div>
+      <div style="padding:clamp(28px,4vw,48px)">
+        <div class="m-micro m-tight" style="font-size:9.5px;letter-spacing:.32em;color:#C9A24B;font-weight:600">{{ sel.tag }}</div>
+        <h2 style="margin:16px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,4vw,42px);line-height:1.12">{{ sel.name }}</h2>
+        <p style="margin:20px 0 0;font-size:14.5px;line-height:1.85;color:rgba(242,239,233,.62);font-weight:300;max-width:620px">{{ sel.desc }}</p>
+        <div style="margin-top:34px;border-top:1px solid rgba(242,239,233,.1)">
+          <div style="display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-size:9px;letter-spacing:.28em;color:rgba(201,162,75,.75);font-weight:600;padding-top:2px">LOCATION</span>
+            <span style="font-size:14px;color:rgba(242,239,233,.75);font-weight:300">{{ sel.loc }}</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-size:9px;letter-spacing:.28em;color:rgba(201,162,75,.75);font-weight:600;padding-top:2px">SCOPE</span>
+            <span style="font-size:14px;color:rgba(242,239,233,.75);font-weight:300">{{ sel.scope }}</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-size:9px;letter-spacing:.28em;color:rgba(201,162,75,.75);font-weight:600;padding-top:2px">CLIENT</span>
+            <span style="font-size:14px;color:rgba(242,239,233,.75);font-weight:300">{{ sel.client }}</span>
+          </div>
+        </div>
+        <a href="Developments.dc.html" class="m-cta" style="margin-top:30px;text-decoration:none;background:#C9A24B;color:#0A0A0B;font-size:10.5px;letter-spacing:.24em;font-weight:600;padding:15px 28px;display:{{ sel.ctaDisplay }};width:fit-content;transition:background .35s ease" style-hover="background:#DBB765">REGISTER INTEREST →</a>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<dc-import name="Footer" hint-size="100%,480px"></dc-import>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;defaultTab&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;all&quot;,&quot;realty&quot;,&quot;construction&quot;,&quot;interiors&quot;,&quot;fire&quot;],&quot;default&quot;:&quot;all&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Behavior&quot;},&quot;animations&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
+class Component extends DCLogic {
+  state = { tab: 'all', sel: null, tabTop: '75px' };
+  gridRef = React.createRef();
+
+  static BGS = [
+    'radial-gradient(85% 60% at 70% 10%,rgba(201,162,75,.1),transparent 60%),linear-gradient(160deg,#18151B,#0D0C10 58%,#131118)',
+    'radial-gradient(85% 60% at 28% 12%,rgba(201,162,75,.08),transparent 60%),linear-gradient(200deg,#151318,#0C0B0F 55%,#161320)',
+    'radial-gradient(85% 60% at 55% 6%,rgba(201,162,75,.12),transparent 60%),linear-gradient(145deg,#141217,#0E0D11 60%,#17141A)',
+  ];
+
+  static DATA = [
+    { cat: 'realty', tag: 'REALTY · COMING SOON', name: 'Lake Vista', loc: 'Samiah Lake City, Rudrapur', value: 'Coming soon', valueFull: 'To be announced', scope: '2 towers · 32 exclusive 2 BHK residences', client: 'Nibras Realty', img: '[ LAKE VISTA — RENDER ]', photo: 'images/site/lakevista-render.jpg', alt: 'Lake Vista — dusk render of the residence facade, Samiah Lake City, Rudrapur', cta: true, desc: 'Lake Vista is the group\u2019s first development under its own name — a premium low-density community within Samiah Lake City, Rudrapur: two contemporary towers of stilt + four floors, holding only 32 exclusive 2 BHK residences of ~850 sq ft.' },
+    { cat: 'construction', tag: 'GOVERNMENT · DEFENCE', name: 'DG MAP — Married Accommodation Project', loc: 'Allahabad · Faizabad · Jaipur', value: '', scope: 'Contracting + PMC · 1,790 dwelling units', client: 'Govt. of India — Engineer-in-Chief, Armed Forces', img: '[ DG MAP TOWERS — ALLAHABAD ]', photo: 'images/site/dgmap-aerial.jpg', alt: 'DG MAP married accommodation township', desc: 'Married accommodation for personnel of the Air Force and Army, raised by the Government of India under the aegis of the Engineer-in-Chief — a prestigious residential programme with allied external services across three cities.' },
+    { cat: 'construction', tag: 'GOVERNMENT · INSTITUTIONAL', name: 'CGEWHO Township — Ancillary Buildings', loc: 'Sector Phi-II, Greater Noida', value: '', scope: 'Contracting + PMC', client: 'CGEWHO — Ministry of Housing & Urban Affairs, Govt. of India', img: '[ CGEWHO COMMUNITY CENTRE ]', photo: 'images/site/cgewho-aerial.jpg', alt: 'CGEWHO township aerial view, Greater Noida', desc: 'Ancillary buildings for the Central Government Employees Welfare Organisation township: club, swimming pool, community centre, nursing home, nursery school, shopping complex, guard rooms, fire-fighting and electrical distribution.' },
+    { cat: 'construction', tag: 'RESIDENTIAL · LUXURY', name: 'Green View-II Apartments', loc: 'PI, Greater Noida', value: '', scope: 'Contracting + PMC · 450 dwelling units', client: 'Green View', img: '[ GREEN VIEW II TOWERS — DUSK ]', photo: 'images/site/greenview-dusk.jpg', alt: 'Green View-II apartment towers at dusk', desc: 'Luxury group housing with modern amenities. Meticulous care from project layout to the specification of every material and fitting — elegant residences delivering an opulent lifestyle.' },
+    { cat: 'construction', tag: 'RESIDENTIAL', name: 'BSNL Officers SAS Ltd.', loc: 'Sector Sigma-IV, Greater Noida', value: '', scope: 'Construction · 110 dwelling units + club', client: 'BSNL Officers Sahkari Awas Samiti Ltd.', img: '[ BSNL OFFICERS HOUSING ]', photo: 'images/site/bsnl-gate.jpg', alt: 'BSNL Officers housing entrance, Sector Sigma-IV', desc: 'Well-designed 2,450 sq ft apartments with strong connectivity to the Eastern Peripheral Expressway and Greater Noida\u2019s principal residential districts.' },
+    { cat: 'construction', tag: 'COMMERCIAL', name: 'Purvanchal Plaza', loc: 'Sector-18 Noida & Mayur Vihar, Delhi', value: '', valueFull: '\u2014', scope: 'Multi-purpose commercial buildings', client: 'Purvanchal Construction', img: '[ PURVANCHAL PLAZA ]', photo: 'images/site/purvanchal-plaza-night.jpg', alt: 'Purvanchal Plaza at night', desc: 'Multi-purpose commercial plazas in two of NCR\u2019s busiest districts. The group\u2019s own offices sit in the Mayur Vihar plaza.' },
+    { cat: 'construction', tag: 'HEALTHCARE', name: 'Alshifa Multispeciality Hospital', loc: 'New Delhi', value: '', valueFull: '\u2014', scope: 'Hospital construction', client: 'Alshifa', img: '[ ALSHIFA HOSPITAL ]', photo: 'images/site/alshifa-facade.jpg', alt: 'Alshifa Multispeciality Hospital facade, New Delhi', desc: 'A multispeciality hospital delivered to healthcare building standards — safe, functional and built for round-the-clock service.' },
+    { cat: 'construction', tag: 'INSTITUTIONAL', name: 'St. Anthony\u2019s Convent School', loc: 'Palwal, Haryana', value: '', scope: 'Junior, senior & service blocks + multi-purpose hall', client: 'Franciscan Sisters\u2019 Trust for Education', img: '[ ST. ANTHONY\u2019S — MULTI-PURPOSE HALL ]', photo: 'images/site/st-anthonys.jpg', alt: 'Students on the St. Anthony\u2019s Convent School campus, Palwal', desc: 'Complete academic campus at Karna village — junior, senior and service blocks with a multi-purpose hall, including services.' },
+    { cat: 'construction', tag: 'INSTITUTIONAL', name: 'Scholar School', loc: 'Jamia Nagar, New Delhi', value: '', scope: 'Civil work incl. services', client: 'Human Welfare Foundation', img: '[ SCHOLAR SCHOOL ]', photo: 'images/site/scholar-school.jpg', alt: 'Parents\u2019 day at the Scholar School, Jamia Nagar', desc: 'School building at Dawat Nagar, Abul Fazal Enclave, for one of India\u2019s leading humanitarian NGOs.' },
+    { cat: 'construction', tag: 'INSTITUTIONAL', name: 'Mewat College', loc: 'Mewat, Haryana', value: '', valueFull: '\u2014', scope: 'Academic block', client: '\u2014', img: '[ MEWAT COLLEGE ]', photo: 'images/site/mewat-college.jpg', alt: 'Mewat College academic block', desc: 'Academic block construction for higher education in Mewat.' },
+    { cat: 'construction', tag: 'RESIDENTIAL · VILLAS', name: 'GAIL SAS Villas', loc: 'Sector PI I & II, Greater Noida', value: '', scope: 'Construction · 7 individual villas', client: 'GAIL Karamchari Sahkari Awas Samiti Ltd.', img: '[ GAIL VILLAS ]', photo: 'images/site/gail-villa.jpg', alt: 'GAIL SAS villa at dusk — glass balconies and pergola roof terrace', desc: 'Individual villas — Nos. 41, 64, 65, 95, 105, 122 and 140 — at Pocket D, Sector PI.' },
+    { cat: 'construction', tag: 'RESIDENTIAL · VILLAS', name: 'Omaxe City Villas', loc: 'Sonipat, Haryana', value: '', scope: 'Construction of individual villas', client: 'Omaxe Limited', img: '[ OMAXE CITY VILLAS ]', photo: 'images/site/omaxe-villas.jpg', alt: 'Row of villas at Omaxe City, Sonipat', desc: 'Individual villas built for Omaxe Limited at Omaxe City, Sonipat.' },
+    { cat: 'construction', tag: 'RESIDENTIAL · SHELL & CORE', name: 'Estate Houses, Jaypee Greens', loc: 'Greater Noida', value: '', scope: 'Civil structural works — shell & core', client: 'Jaypee Greens', img: '[ JAYPEE GREENS ESTATE HOUSES ]', photo: 'images/site/jaypee-estate.jpg', alt: 'Estate house with pergola carport at Jaypee Greens, Greater Noida', desc: 'Shell and core civil structural works for estate houses E-4, E-5 and E-12 in Land II at Jaypee Greens.' },
+    { cat: 'interiors', tag: 'INTERIORS · RESIDENTIAL', name: 'Green View-II Show Residences', loc: 'Greater Noida', value: '', valueFull: '\u2014', scope: 'Living & bedroom fit-outs', client: 'Nibras Group', img: '[ SHOW RESIDENCE — LIVING ]', photo: 'images/site/interiors-bedroom.jpg', alt: 'Green View-II show residence bedroom fit-out', desc: 'Show-residence interiors for the group\u2019s own Green View-II — living and bedroom fit-outs setting the finish standard for 450 homes.' },
+    { cat: 'interiors', tag: 'INTERIORS · PORTFOLIO', name: 'Private Penthouse — Living & Dining', loc: 'NCR', value: '', valueFull: '\u2014', scope: 'Turnkey residential fit-out', client: 'Private', img: '[ PENTHOUSE LIVING & DINING ]', photo: 'images/site/interiors-lounge.jpg', alt: 'Private residence living room fit-out', desc: 'Nibras Interiors portfolio piece. Photography to be supplied from nibrasinteriors.com.' },
+    { cat: 'fire', tag: 'FIRE & ELECTRICAL', name: 'Kailash Dham CGHS', loc: 'Sector-50, Noida', value: '', valueFull: '\u2014', scope: 'E.S.S. for high-rise housing complex', client: 'Kailash Dham C.G.H.S. Ltd.', img: '[ SUB-STATION — KAILASH DHAM ]', photo: 'images/site/fire-ess-1.jpg', alt: 'Electrical works at Kailash Dham CGHS towers', desc: 'Electrical sub-station for a high-rise multi-storeyed housing complex at Plot E-1, Sector-50.' },
+    { cat: 'fire', tag: 'FIRE & ELECTRICAL', name: 'India Islamic Cultural Centre', loc: 'Lodhi Road, New Delhi', value: '', valueFull: '\u2014', scope: 'E.S.S. & power management', client: 'India Islamic Cultural Centre', img: '[ IICC — LODHI ROAD ]', photo: 'images/site/iicc.jpg', alt: 'India Islamic Cultural Centre, Lodhi Road', desc: 'Electrical sub-station and power management works at 87\u201388 Lodhi Road.' },
+    { cat: 'fire', tag: 'FIRE & ELECTRICAL', name: 'PMO Employees\u2019 CGHS', loc: 'Sector-62, Noida', value: '', valueFull: '\u2014', scope: 'E.S.S. for high-rise housing complex', client: 'P.M.O. C.G.H.S. Ltd. — employees of the Prime Minister\u2019s Office', img: '[ SUB-STATION — PMO CGHS ]', photo: 'images/site/fire-ess-2.jpg', alt: 'Electrical sub-station works, PMO Employees\u2019 CGHS', desc: 'Electrical sub-station for the high-rise housing complex of Prime Minister\u2019s Office employees, Plot C-58/20.' },
+    { cat: 'fire', tag: 'FIRE & ELECTRICAL', name: 'PCW Silver City I & II', loc: 'Noida & Greater Noida', value: '', valueFull: '\u2014', scope: 'Sub-station, electrification & fire-fighting', client: 'PCW Pvt. Ltd.', img: '[ SILVER CITY — E&M WORKS ]', photo: 'images/site/silver-city.jpg', alt: 'Purvanchal Silver City towers and central fountain gardens, Noida', desc: 'Supply and installation of sub-station equipment, internal and external electrification and fire-fighting works across Silver City I (Sector-93, Noida) and Silver City II (Sector PIE-II, Greater Noida).' },
+  ];
+
+  static TABS = [
+    { id: 'all', label: 'ALL' },
+    { id: 'realty', label: 'REAL ESTATE DEVELOPMENT' },
+    { id: 'construction', label: 'CONSTRUCTION' },
+    { id: 'interiors', label: 'INTERIOR DESIGN' },
+    { id: 'fire', label: 'FIRE & ELECTRICAL' },
+  ];
+
+  componentDidMount() {
+    const hashMap = { '#realty': 'realty', '#construction': 'construction', '#interiors': 'interiors', '#fire': 'fire', '#all': 'all' };
+    const fromHash = hashMap[(window.location.hash || '').toLowerCase()];
+    const initial = fromHash || this.props.defaultTab;
+    if (initial && initial !== 'all' && Component.TABS.some((t) => t.id === initial)) this.setState({ tab: initial });
+    this._onKey = (e) => { if (e.key === 'Escape') this._close(); };
+    window.addEventListener('keydown', this._onKey);
+    if (this.props.animations ?? true) {
+      import('./fx.js').then((m) => m.initFX(document)).catch(() => {});
+    }
+    const muteVid = () => {
+      const v = document.getElementById('nb-vid');
+      if (v) { v.muted = true; v.defaultMuted = true; v.volume = 0; }
+    };
+    muteVid();
+    setTimeout(muteVid, 400);
+    // Keep the sticky tab bar flush with the auto-hiding nav
+    this._lastY2 = window.scrollY;
+    this._navHid = false;
+    this._onScrollTop = () => {
+      const y = window.scrollY;
+      let hid = this._navHid;
+      const dy = y - this._lastY2;
+      if (Math.abs(dy) > 6) {
+        if (dy > 0 && y > 140) hid = true;
+        else if (dy < 0) hid = false;
+        this._lastY2 = y;
+      }
+      if (y < 90) hid = false;
+      if (hid !== this._navHid) {
+        this._navHid = hid;
+        this.setState({ tabTop: hid ? '0px' : '75px' });
+      }
+    };
+    window.addEventListener('scroll', this._onScrollTop, { passive: true });
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._onKey);
+    window.removeEventListener('scroll', this._onScrollTop);
+    document.body.style.overflow = '';
+  }
+
+  _setTab(id) {
+    if (id === this.state.tab) return;
+    const g = this.gridRef.current;
+    if (g) { g.style.opacity = '0'; g.style.transform = 'translateY(12px)'; }
+    setTimeout(() => {
+      this.setState({ tab: id }, () => {
+        setTimeout(() => {
+          const g2 = this.gridRef.current;
+          if (g2) { g2.style.opacity = '1'; g2.style.transform = 'translateY(0)'; }
+        }, 30);
+      });
+    }, 270);
+  }
+
+  _open(p) { this.setState({ sel: p }); document.body.style.overflow = 'hidden'; }
+  _close() { if (!this.state.sel) return; this.setState({ sel: null }); document.body.style.overflow = ''; }
+
+  renderVals() {
+    const { tab, sel } = this.state;
+    const counts = {};
+    Component.DATA.forEach((p) => { counts[p.cat] = (counts[p.cat] || 0) + 1; });
+    const tabs = Component.TABS.map((t) => {
+      const active = t.id === tab;
+      return {
+        ...t,
+        count: String(t.id === 'all' ? Component.DATA.length : counts[t.id] || 0),
+        color: active ? '#C9A24B' : 'rgba(242,239,233,.55)',
+        countColor: active ? 'rgba(201,162,75,.85)' : 'rgba(242,239,233,.3)',
+        border: active ? '#C9A24B' : 'rgba(0,0,0,0)',
+        onSelect: () => this._setTab(t.id),
+      };
+    });
+    const projects = Component.DATA
+      .filter((p) => tab === 'all' || p.cat === tab)
+      .map((p, i) => ({
+        ...p,
+        idx: String(i + 1).padStart(2, '0'),
+        bg: Component.BGS[i % 3],
+        bgImg: p.photo ? "url('" + p.photo + "')" : 'none',
+        alt: p.alt || p.name,
+        locCaps: (p.loc || '').split('·')[0].trim().toUpperCase(),
+        valDisplay: p.value ? 'block' : 'none',
+        labelDisplay: p.photo ? 'none' : 'flex',
+        phDisplay: !p.photo && p.ph ? 'inline-block' : 'none',
+        onOpen: () => this._open(p),
+      }));
+    const s = sel || {};
+    return {
+      tabs,
+      projects,
+      tabTop: this.state.tabTop || '75px',
+      gridRef: this.gridRef,
+      modalOpen: !!sel,
+      sel: {
+        name: s.name || '', tag: s.tag || '', loc: s.loc || '', scope: s.scope || '',
+        desc: s.desc || '', client: s.client || '\u2014',
+        valueFull: s.valueFull || s.value || '\u2014',
+        img: s.img || '', bg: s.bg || Component.BGS[0],
+        bgImg: s.photo ? "url('" + s.photo + "')" : 'none', alt: s.alt || s.name || '',
+        imgDisplay: s.photo ? 'block' : 'none',
+        labelDisplay: s.photo ? 'none' : 'block',
+        ctaDisplay: s.cta ? 'inline-block' : 'none',
+      },
+      closeModal: () => this._close(),
+      stopClick: (e) => e.stopPropagation(),
+    };
+  }
+}
+</script>
+</body>
+</html>

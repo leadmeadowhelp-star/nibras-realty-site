@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+html{background:#0A0A0B}
+</style>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Our Legacy — Nibras Realty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The story of the Nibras Group — forty years of engineering, twenty years of delivered construction, and the launch of Nibras Realty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;background:#0A0A0B}
+body{margin:0;background:#0A0A0B;color:#F2EFE9;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#C9A24B;color:#0A0A0B}
+body::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");background-size:150px 150px}
+@media (max-width: 767px){
+  .m-wipe-track{height:186vh !important}
+  .m-hero-sticky{height:100svh !important}
+  .m-wipe-hint{display:none !important}
+  .m-then,.m-now{max-width:calc(100vw - 36px) !important}
+  .m-then{bottom:82px !important}
+  .m-now{bottom:22px !important}
+  .m-micro{font-size:10px !important}
+  .m-micro-tight{letter-spacing:.16em !important}
+  .m-founder-frame{aspect-ratio:7/8 !important}
+  .m-founder-img{object-position:50% 0% !important}
+  input,select,textarea{font-size:16px !important}
+}
+</style>
+</helmet>
+<div data-screen-label="About / Legacy" style="background:#0A0A0B;color:#F2EFE9">
+<dc-import name="Nav" active="about" hint-size="100%,0px"></dc-import>
+
+<!-- ============ OPENING — SCROLL WIPE (THEN → NOW) ============ -->
+<section id="nb-wipe-track" class="m-wipe-track" style="position:relative;height:310vh">
+  <div class="m-hero-sticky" style="position:sticky;top:0;height:100vh;min-height:540px;overflow:hidden;background:#0A0A0B">
+    <img src="images/site/dgmap-aerial.jpg" alt="Then — DG MAP township, built for the Armed Forces" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.72)">
+    <div id="nb-wipe-top" style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(90deg,transparent 100%,#000 114%);mask-image:linear-gradient(90deg,transparent 100%,#000 114%)">
+      <img src="images/site/lakevista-render.jpg" alt="Now — Lake Vista by Nibras Realty, Greater Noida" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.04) brightness(.82)">
+    </div>
+    <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,8,10,.74),transparent 26%),linear-gradient(0deg,rgba(8,8,10,.82),transparent 32%),radial-gradient(52% 42% at 50% 44%,rgba(8,8,10,.5),transparent 78%)"></div>
+    <div id="nb-wipe-content" style="position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 clamp(20px,4vw,48px)">
+      <div style="font-size:10px;letter-spacing:.5em;color:rgba(201,162,75,.8);font-weight:500">OUR LEGACY</div>
+      <h1 style="margin:22px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,6vw,84px);line-height:1.06;color:#F2EFE9;text-shadow:0 2px 40px rgba(8,8,10,.8);text-wrap:balance">The story behind the <em style="color:#C9A24B;font-weight:500">name.</em></h1>
+      <p style="margin:24px 0 0;max-width:480px;font-size:14.5px;line-height:1.75;color:rgba(242,239,233,.72);font-weight:300;text-shadow:0 1px 20px rgba(8,8,10,.9)">What we built for others becomes what we build as our own.</p>
+    </div>
+    <div id="nb-then" class="m-then" style="position:absolute;left:clamp(18px,3vw,44px);bottom:26px;pointer-events:none;text-align:left">
+      <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.24em;color:rgba(242,239,233,.55)">THEN</div>
+      <div class="m-micro m-micro-tight" style="margin-top:7px;font-size:9.5px;letter-spacing:.3em;color:rgba(242,239,233,.75);font-weight:500">BUILT FOR OTHERS — DG MAP · 1,790 HOMES</div>
+    </div>
+    <div id="nb-now" class="m-now" style="position:absolute;right:clamp(18px,3vw,44px);bottom:26px;pointer-events:none;text-align:right;opacity:.35">
+      <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.24em;color:rgba(201,162,75,.75)">NOW</div>
+      <div class="m-micro m-micro-tight" style="margin-top:7px;font-size:9.5px;letter-spacing:.3em;color:#C9A24B;font-weight:500">BUILDING OUR OWN — LAKE VISTA · RUDRAPUR</div>
+    </div>
+    <div id="nb-wipe-hint" class="m-wipe-hint" style="position:absolute;bottom:26px;left:50%;transform:translateX(-50%);pointer-events:none;font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.3em;color:rgba(242,239,233,.5);white-space:nowrap">SCROLL TO REVEAL</div>
+  </div>
+</section>
+
+<!-- ============ EDITORIAL ============ -->
+<section style="max-width:1280px;margin:0 auto;padding:clamp(56px,8vw,100px) clamp(20px,4vw,48px) 0;box-sizing:border-box">
+  <div style="display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,80px);align-items:flex-start">
+    <p data-reveal style="flex:1.4 1 460px;min-width:300px;margin:0;font-family:'Cormorant Garamond',serif;font-size:clamp(22px,2.6vw,31px);line-height:1.6;color:rgba(242,239,233,.88);font-weight:400;text-wrap:pretty">Every Nibras project traces back to one man&rsquo;s drawing board. Shahid Shamim — a first-class civil engineer out of Aligarh Muslim University — spent four decades building: first across India, then the Gulf, rising from site engineer to General Manager on works from the Emirates to Jeddah.</p>
+    <div data-reveal data-reveal-delay="140" style="flex:1 1 300px;min-width:280px;border-top:1px solid rgba(201,162,75,.35);padding-top:26px">
+      <p style="margin:0;font-size:15.5px;line-height:1.9;color:rgba(242,239,233,.62);font-weight:300;text-wrap:pretty">In 2001 he came home and founded Mass Construction Company. By 2005 it had become Nibras Construction Pvt. Ltd. — contractor and project manager to the Government of India, the Armed Forces and NCR&rsquo;s leading private developers. Nibras Interiors followed, finishing what the group built. Nibras Realty is the third chapter: the one with our own name on the gate.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CMD PROFILE ============ -->
+<section style="background:#0C0B0E;border-top:1px solid rgba(242,239,233,.06);border-bottom:1px solid rgba(242,239,233,.06);margin-top:clamp(90px,12vw,150px)">
+  <div style="max-width:1280px;margin:0 auto;padding:clamp(90px,11vw,140px) clamp(20px,4vw,48px);box-sizing:border-box">
+    <div data-reveal style="display:flex;align-items:center;gap:16px">
+      <span style="width:56px;height:1px;background:#C9A24B;display:block"></span>
+      <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">LEADERSHIP</span>
+    </div>
+    <h2 data-reveal data-reveal-delay="100" style="margin:22px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.4vw,58px);line-height:1.08;max-width:14em">The hands on the drawings.</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(44px,6vw,90px);align-items:flex-start;margin-top:clamp(52px,7vw,80px)">
+      <div data-reveal style="flex:0 1 400px;min-width:280px">
+        <div style="position:relative;padding:0 0 22px 22px">
+          <div style="position:absolute;left:0;bottom:0;top:22px;right:22px;border:1px solid rgba(201,162,75,.5)"></div>
+          <div class="m-founder-frame" style="position:relative;aspect-ratio:3/4;overflow:hidden;background:radial-gradient(120% 90% at 50% -10%,#1C1820,#050506 70%);box-shadow:0 30px 80px rgba(0,0,0,.5)">
+            <img src="images/site/founder-portrait.jpg" alt="Mr. Shahid Shamim, Chairman — Nibras Group" class="m-founder-img" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 14%;filter:contrast(1.03) brightness(1.01)">
+            <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,5,6,.5),transparent 26%)"></div>
+          </div>
+        </div>
+        <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:baseline;padding-left:22px">
+          <span class="m-micro" style="font-size:9px;letter-spacing:.32em;color:rgba(242,239,233,.42);font-weight:500">CHAIRMAN&rsquo;S OFFICE</span>
+        </div>
+      </div>
+      <div style="flex:1.3 1 420px;min-width:300px;padding-top:6px">
+        <div data-reveal style="display:flex;align-items:baseline;gap:16px">
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.65)">01</span>
+          <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">CHAIRMAN — NIBRAS GROUP</span>
+        </div>
+        <h3 data-reveal data-reveal-delay="100" style="margin:20px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(44px,5.4vw,72px);line-height:1.03;color:#F2EFE9">Shahid Shamim</h3>
+        <p data-reveal data-reveal-delay="180" style="margin:26px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(19px,2vw,23px);line-height:1.5;color:rgba(201,162,75,.85);max-width:30em">&ldquo;A stickler for detail, exacting on quality-control norms, uncompromising on handover dates.&rdquo;</p>
+        <p data-reveal data-reveal-delay="240" style="margin:26px 0 0;font-size:15.5px;line-height:1.95;color:rgba(242,239,233,.65);font-weight:300;max-width:36em">Forty years in construction — from site engineer in India to senior engineer and General Manager with multinational firms in the UAE and the Kingdom of Saudi Arabia. Every Nibras standard traces back to his site book.</p>
+        <div data-reveal data-reveal-delay="300" style="margin-top:clamp(36px,5vw,52px);border-top:1px solid rgba(242,239,233,.1);max-width:600px">
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">EDUCATION</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">B.E. Civil Engineering, First Class — Aligarh Muslim University (AMU)</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">GULF CAREER</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">Huta&ndash;Hager Field (German) · Al-Mashriq Architectural Construction — UAE 1992&ndash;94, KSA 1995&ndash;2001</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">FOUNDED</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">Mass Construction Company, 2001 → Nibras Construction Pvt. Ltd., 2005</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap-reverse;gap:clamp(44px,6vw,90px);align-items:flex-start;margin-top:clamp(70px,9vw,110px);border-top:1px solid rgba(242,239,233,.08);padding-top:clamp(52px,7vw,80px)">
+      <div style="flex:1.3 1 420px;min-width:300px;padding-top:6px">
+        <div data-reveal style="display:flex;align-items:baseline;gap:16px">
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.65)">02</span>
+          <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">DIRECTOR — NIBRAS REALTY</span>
+        </div>
+        <h3 data-reveal data-reveal-delay="100" style="margin:20px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(44px,5.4vw,72px);line-height:1.03;color:#F2EFE9">Ahmed Adeil</h3>
+        <p data-reveal data-reveal-delay="180" style="margin:26px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(19px,2vw,23px);line-height:1.5;color:rgba(201,162,75,.85);max-width:30em">&ldquo;Engineering precision, finished with a designer&rsquo;s eye.&rdquo;</p>
+        <p data-reveal data-reveal-delay="240" style="margin:26px 0 0;font-size:15.5px;line-height:1.95;color:rgba(242,239,233,.65);font-weight:300;max-width:36em">Ahmed Adeil is a civil engineer by training and a developer by experience. A graduate of Heriot-Watt University, he brings two decades of hands-on expertise across construction, project delivery and real estate markets. As Director of Nibras Realty, he leads with a rare dual perspective — the technical rigour of an engineer and the market instinct of a seasoned developer.</p>
+        <div data-reveal data-reveal-delay="300" style="margin-top:clamp(36px,5vw,52px);border-top:1px solid rgba(242,239,233,.1);max-width:600px">
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">EDUCATION</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">Civil Engineering — Heriot-Watt University, United Kingdom</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">FOUNDED</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">Nibras Interiors · Nibras Realty — Founder &amp; Visionary</span>
+          </div>
+          <div style="display:grid;grid-template-columns:minmax(120px,160px) 1fr;gap:16px;padding:19px 0;border-bottom:1px solid rgba(242,239,233,.08)">
+            <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.2em;color:rgba(201,162,75,.7);font-weight:500;padding-top:4px">ROLE</span>
+            <span style="font-size:14.5px;line-height:1.7;color:rgba(242,239,233,.78);font-weight:300">Director — Nibras Realty</span>
+          </div>
+        </div>
+      </div>
+      <div data-reveal style="flex:0 1 400px;min-width:280px">
+        <div style="position:relative;padding:0 22px 22px 0">
+          <div style="position:absolute;right:0;bottom:0;top:22px;left:22px;border:1px solid rgba(201,162,75,.5)"></div>
+          <div style="position:relative;aspect-ratio:3/4;overflow:hidden;background:#0A0A0B">
+            <img src="images/site/director-portrait2.jpg" alt="Mr. Ahmed Adeil, Director — Nibras Realty" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.94) contrast(1.04)">
+            <div style="position:absolute;inset:0;background:radial-gradient(90% 75% at 50% 34%,transparent 42%,rgba(10,10,11,.55) 78%,#0A0A0B 100%)"></div>
+          </div>
+        </div>
+        <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:baseline;padding-right:22px">
+          <span class="m-micro" style="font-size:9px;letter-spacing:.32em;color:rgba(242,239,233,.42);font-weight:500">DIRECTOR&rsquo;S OFFICE</span>
+        </div>
+      </div>
+    </div>
+    <div data-reveal style="margin-top:clamp(56px,8vw,90px);display:flex;flex-wrap:wrap;gap:28px clamp(28px,4vw,56px);align-items:flex-start">
+      <div style="flex:0 0 auto;max-width:220px">
+        <div style="font-size:10px;letter-spacing:.44em;color:#C9A24B;font-weight:500">RECOGNITION</div>
+        <p style="margin:14px 0 0;font-size:13px;line-height:1.75;color:rgba(242,239,233,.5);font-weight:300">Site visits hosted for a former President of India and chiefs of the armed services.</p>
+      </div>
+      <figure style="margin:0;flex:1 1 240px;max-width:340px">
+        <img src="images/site/recognition-president.jpg" alt="Mr. Shahid Shamim receiving a former President of India on site" style="width:100%;aspect-ratio:3/2;object-fit:cover;border:1px solid rgba(201,162,75,.3);box-sizing:border-box;display:block;filter:grayscale(.3) contrast(1.04) brightness(.95)">
+        <figcaption class="m-micro" style="margin-top:10px;font-size:8.5px;letter-spacing:.24em;color:rgba(242,239,233,.45);font-weight:500;line-height:1.7">RECEIVING A FORMER PRESIDENT OF INDIA — SITE VISIT</figcaption>
+      </figure>
+      <figure style="margin:0;flex:1 1 240px;max-width:340px">
+        <img src="images/site/recognition-airforce.jpg" alt="Mr. Shahid Shamim with the Air Force chief during a site visit" style="width:100%;aspect-ratio:3/2;object-fit:cover;border:1px solid rgba(201,162,75,.3);box-sizing:border-box;display:block;filter:grayscale(.3) contrast(1.04) brightness(.95)">
+        <figcaption class="m-micro" style="margin-top:10px;font-size:8.5px;letter-spacing:.24em;color:rgba(242,239,233,.45);font-weight:500;line-height:1.7">WITH THE AIR FORCE CHIEF — DG MAP</figcaption>
+      </figure>
+    </div>
+    <blockquote data-reveal style="margin:clamp(70px,9vw,110px) auto 0;max-width:860px;text-align:center;padding:0;position:relative">
+      <div aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:clamp(90px,12vw,150px);line-height:.6;color:rgba(201,162,75,.28);user-select:none">&ldquo;</div>
+      <p style="margin:10px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(30px,4.4vw,52px);line-height:1.28;color:#C9A24B;text-wrap:balance">On these beams we are building dreams.</p>
+      <footer style="margin-top:30px;display:flex;align-items:center;justify-content:center;gap:18px">
+        <span style="width:44px;height:1px;background:rgba(201,162,75,.4);display:block"></span>
+        <span class="m-micro m-micro-tight" style="font-size:9.5px;letter-spacing:.4em;color:rgba(242,239,233,.5);font-weight:500">SHAHID SHAMIM — CHAIRMAN, NIBRAS GROUP</span>
+        <span style="width:44px;height:1px;background:rgba(201,162,75,.4);display:block"></span>
+      </footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ FOUNDER'S JOURNEY — STICKY YEAR + PHOTO CHAPTERS ============ -->
+<section style="max-width:1280px;margin:0 auto;padding:clamp(96px,13vw,160px) clamp(20px,4vw,48px) 0;box-sizing:border-box">
+  <div data-reveal style="display:flex;align-items:center;gap:16px">
+    <span style="width:56px;height:1px;background:#C9A24B;display:block"></span>
+    <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">THE FOUNDER&rsquo;S JOURNEY</span>
+  </div>
+  <h2 data-reveal data-reveal-delay="100" style="margin:22px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.4vw,58px);line-height:1.08;max-width:14em">From the Gulf&rsquo;s shores to our own gate.</h2>
+  <div id="nb-journey" style="display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,80px);margin-top:clamp(48px,6vw,72px);align-items:flex-start">
+    <div style="flex:1 1 240px;min-width:230px;position:sticky;top:0;z-index:5;background:#0A0A0B;padding:14px 0 18px;align-self:flex-start">
+      <div id="nb-j-inner" style="transition:opacity .3s ease,transform .3s ease">
+        <div id="nb-j-year" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(84px,10vw,160px);line-height:.95;color:#F2EFE9;font-variant-numeric:tabular-nums">1984</div>
+        <div id="nb-j-label" class="m-micro m-micro-tight" style="margin-top:16px;font-size:9.5px;letter-spacing:.4em;color:#C9A24B;font-weight:600">THE ENGINEER · ALIGARH</div>
+      </div>
+      <div style="margin-top:22px;width:min(220px,80%);height:1px;background:rgba(242,239,233,.12);overflow:hidden"><span id="nb-j-prog" style="display:block;width:100%;height:100%;background:#C9A24B;transform:scaleX(0);transform-origin:left center;transition:transform .6s cubic-bezier(.22,.61,.21,1)"></span></div>
+      <div class="m-micro" style="margin-top:14px;font-family:ui-monospace,Menlo,monospace;font-size:8.5px;letter-spacing:.26em;color:rgba(242,239,233,.35)"><span id="nb-j-count">01</span> / 06</div>
+    </div>
+    <div style="flex:2.2 1 460px;min-width:min(460px,100%);display:flex;flex-direction:column;gap:clamp(56px,7vw,88px)">
+      <div data-j-block data-year="1984" data-label="THE ENGINEER · ALIGARH" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.28);box-sizing:border-box"><img src="images/site/hero-rebar.jpg" alt="On the rebar deck — the first sites of a forty-year career" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.9) contrast(1.06) brightness(.94)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15">The Engineer</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">1984</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:560px">A first-class civil engineering graduate of Aligarh Muslim University takes to the field — the first sites of a forty-year career.</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(242,239,233,.42);font-weight:500">B.E. CIVIL ENGINEERING, FIRST CLASS — AMU</div>
+      </div>
+      <div data-j-block data-year="1992" data-label="THE GULF · UAE" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.28);box-sizing:border-box"><img src="images/site/gulf-uae.jpg" alt="On site in the Emirates, early 1990s" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15) sepia(.1) contrast(1.03) brightness(.98)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15">United Arab Emirates</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">1992 — 1994</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:560px">First Gulf posting. Senior engineer with multinational contractors on commercial and residential works.</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(242,239,233,.42);font-weight:500">SENIOR ENGINEER · MULTINATIONAL FIRMS</div>
+      </div>
+      <div data-j-block data-year="1995" data-label="THE GULF · SAUDI ARABIA" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.28);box-sizing:border-box"><img src="images/site/gulf-dredger.jpg" alt="The dredger team at Obhur Creek, Jeddah" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15) sepia(.1) contrast(1.03) brightness(.98)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15">Kingdom of Saudi Arabia</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">1995 — 2001</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:560px">Jeddah. Senior engineer, then General Manager — Huta&ndash;Hager Field and Al-Mashriq Architectural Construction. Dredging and marine works at Obhur Creek.</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(242,239,233,.42);font-weight:500">GENERAL MANAGER · HUTA&ndash;HAGER FIELD · AL-MASHRIQ</div>
+      </div>
+      <div data-j-block data-year="2001" data-label="THE RETURN · DELHI NCR" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.28);box-sizing:border-box"><img src="images/site/mcc-site.jpg" alt="Engineers on the rebar deck at an early MCC site" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;filter:grayscale(.15) sepia(.1) contrast(1.03) brightness(.98)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15">Mass Construction Company</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">2001 → 2005</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:560px">Return to India. MCC takes its first contracts in Delhi NCR — and by 2005 becomes Nibras Construction Pvt. Ltd. &ldquo;Building a Tradition of Excellence.&rdquo;</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(242,239,233,.42);font-weight:500">MCC 2001 → NCPL 2005 · CONTRACTING &amp; PMC</div>
+      </div>
+      <div data-j-block data-year="2005" data-label="THE BUILDER · NCPL" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.28);box-sizing:border-box"><img src="images/site/cgewho-aerial.jpg" alt="CGEWHO township, Greater Noida — delivered" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.2) sepia(.06) contrast(1.04) brightness(.95)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15">The delivery years</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">2005 — PRESENT</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:560px">CGEWHO township ancillary works, Greater Noida. DG MAP — 1,790 homes for the Armed Forces across Allahabad, Faizabad and Jaipur. Green View-II — 450 luxury residences. Nibras Interiors follows, finishing what the group builds.</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(242,239,233,.42);font-weight:500">CGEWHO · DG MAP · GREEN VIEW-II — DELIVERED</div>
+      </div>
+      <div data-j-block data-year="2026" data-label="THE DEVELOPER · NIBRAS REALTY" data-reveal>
+        <div style="aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,162,75,.45);box-sizing:border-box"><img src="images/site/lakevista-render.jpg" alt="Lake Vista by Nibras Realty — dusk render, Greater Noida" style="width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92) contrast(1.03) brightness(.96)"></div>
+        <div style="margin-top:22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap">
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15;color:#C9A24B">Nibras Realty</h3>
+          <span class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.2em;color:rgba(201,162,75,.7)">2026</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.7);font-weight:300;max-width:560px">The third chapter. The group stops building for others and starts developing under its own name — beginning with Lake Vista, Greater Noida.</p>
+        <div class="m-micro m-micro-tight" style="margin-top:14px;font-size:9px;letter-spacing:.28em;color:rgba(201,162,75,.6);font-weight:500">LAKE VISTA · 2 TOWERS · 32 EXCLUSIVE 2 BHK RESIDENCES</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section style="max-width:1280px;margin:0 auto;padding:clamp(96px,13vw,160px) clamp(20px,4vw,48px) 0;box-sizing:border-box">
+  <div data-reveal style="display:flex;align-items:center;gap:16px">
+    <span style="width:56px;height:1px;background:#C9A24B;display:block"></span>
+    <span style="font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">VALUES</span>
+  </div>
+  <h2 data-reveal data-reveal-delay="100" style="margin:22px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.4vw,58px);line-height:1.08">What the group is built on.</h2>
+  <div style="margin-top:clamp(48px,6vw,64px);border-top:1px solid rgba(242,239,233,.14)">
+    <div data-reveal style="display:flex;flex-wrap:wrap;align-items:center;gap:20px clamp(28px,4vw,56px);padding:clamp(30px,4vw,44px) clamp(4px,1vw,12px);border-bottom:1px solid rgba(242,239,233,.09);transition:background .45s ease,padding-left .45s ease" style-hover="background:rgba(201,162,75,.035);padding-left:clamp(12px,2vw,26px)">
+      <svg width="46" height="46" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto" fill="none" stroke="#C9A24B" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m11 17 2 2a1 1 0 1 0 3-3"></path>
+        <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path>
+        <path d="m21 3 1 11h-2"></path>
+        <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path>
+        <path d="M3 4h8"></path>
+      </svg>
+      <div style="flex:1 1 200px;min-width:180px">
+        <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.3em;color:rgba(201,162,75,.6)">01</div>
+        <h3 style="margin:8px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1">Integrity</h3>
+      </div>
+      <p style="flex:1.4 1 280px;min-width:240px;margin:0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:520px">A handshake that holds. We price honestly, build what we drew, and hand over what we promised.</p>
+    </div>
+    <div data-reveal data-reveal-delay="80" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px clamp(28px,4vw,56px);padding:clamp(30px,4vw,44px) clamp(4px,1vw,12px);border-bottom:1px solid rgba(242,239,233,.09);transition:background .45s ease,padding-left .45s ease" style-hover="background:rgba(201,162,75,.035);padding-left:clamp(12px,2vw,26px)">
+      <svg width="46" height="46" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 auto" fill="none" stroke="#C9A24B" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 13c0 5-3.5 7.5-7.66 8.94a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1 1 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+        <path d="m9 12 2 2 4-4"></path>
+      </svg>
+      <div style="flex:1 1 200px;min-width:180px">
+        <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.3em;color:rgba(201,162,75,.6)">02</div>
+        <h3 style="margin:8px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1">Safety</h3>
+      </div>
+      <p style="flex:1.4 1 280px;min-width:240px;margin:0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:520px">Non-negotiable — every worker home safe, on every site, every day.</p>
+    </div>
+    <div data-reveal data-reveal-delay="160" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px clamp(28px,4vw,56px);padding:clamp(30px,4vw,44px) clamp(4px,1vw,12px);border-bottom:1px solid rgba(242,239,233,.09);transition:background .45s ease,padding-left .45s ease" style-hover="background:rgba(201,162,75,.035);padding-left:clamp(12px,2vw,26px)">
+      <svg width="46" height="46" viewBox="0 0 40 40" aria-hidden="true" style="flex:0 0 auto" fill="none" stroke="#C9A24B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 33 H13 V27 H20 V21 H27 V15 H33"></path>
+        <line x1="30.5" y1="15" x2="30.5" y2="6"></line>
+        <path d="M30.5 6.5 L37 8.5 L30.5 10.5 Z"></path>
+      </svg>
+      <div style="flex:1 1 200px;min-width:180px">
+        <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.3em;color:rgba(201,162,75,.6)">03</div>
+        <h3 style="margin:8px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1">Success</h3>
+      </div>
+      <p style="flex:1.4 1 280px;min-width:240px;margin:0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:520px">Built step by step, measured at the summit — in handovers, not launches. 2,300 families hold the proof.</p>
+    </div>
+    <div data-reveal data-reveal-delay="240" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px clamp(28px,4vw,56px);padding:clamp(30px,4vw,44px) clamp(4px,1vw,12px);border-bottom:1px solid rgba(242,239,233,.09);transition:background .45s ease,padding-left .45s ease" style-hover="background:rgba(201,162,75,.035);padding-left:clamp(12px,2vw,26px)">
+      <svg width="46" height="46" viewBox="0 0 40 40" aria-hidden="true" style="flex:0 0 auto" fill="none" stroke="#C9A24B" stroke-width="1.2" stroke-linecap="round">
+        <circle cx="11" cy="15.5" r="2.8" opacity=".55"></circle>
+        <path d="M5.5 29 C5.5 24 7.8 21.5 11 21.5 C12.4 21.5 13.6 22 14.5 22.9" opacity=".55"></path>
+        <circle cx="29" cy="15.5" r="2.8" opacity=".55"></circle>
+        <path d="M34.5 29 C34.5 24 32.2 21.5 29 21.5 C27.6 21.5 26.4 22 25.5 22.9" opacity=".55"></path>
+        <circle cx="20" cy="13" r="3.4"></circle>
+        <path d="M13 30 C13 24 16 21 20 21 C24 21 27 24 27 30"></path>
+      </svg>
+      <div style="flex:1 1 200px;min-width:180px">
+        <div class="m-micro" style="font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.3em;color:rgba(201,162,75,.6)">04</div>
+        <h3 style="margin:8px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,3vw,38px);line-height:1.1">Teamwork</h3>
+      </div>
+      <p style="flex:1.4 1 280px;min-width:240px;margin:0;font-size:14.5px;line-height:1.8;color:rgba(242,239,233,.6);font-weight:300;max-width:520px">One crew, from engineer to mason — many hands, one standard.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOCIAL RESPONSIBILITY ============ -->
+<section style="max-width:1280px;margin:clamp(96px,13vw,160px) auto 0;padding:0 clamp(20px,4vw,48px);box-sizing:border-box">
+  <div data-reveal style="border:1px solid rgba(201,162,75,.2);background:rgba(201,162,75,.03);padding:clamp(40px,6vw,64px);display:flex;flex-wrap:wrap;gap:32px 64px;align-items:baseline">
+    <div style="flex:0 0 auto;font-size:10.5px;letter-spacing:.44em;color:#C9A24B;font-weight:500">THE RIGHT CAUSES</div>
+    <p style="flex:1 1 400px;margin:0;font-size:15.5px;line-height:1.85;color:rgba(242,239,233,.65);font-weight:300;max-width:640px">Some work is measured differently. With the Human Welfare Foundation, the group built the Scholar School in Jamia Nagar, New Delhi. It also delivered the Alshifa Multispeciality Hospital. Quiet work, done properly.</p>
+    <img src="images/site/csr-school.jpg" alt="Students of the Scholar School, Jamia Nagar" style="flex:0 1 260px;min-width:210px;aspect-ratio:16/10;object-fit:cover;border:1px solid rgba(201,162,75,.25);box-sizing:border-box;align-self:center;filter:grayscale(1) contrast(1.06) brightness(.92)">
+  </div>
+</section>
+
+<!-- ============ NEXT LINKS ============ -->
+<section style="max-width:1280px;margin:clamp(96px,13vw,160px) auto 0;padding:0 clamp(20px,4vw,48px) clamp(96px,13vw,160px);box-sizing:border-box">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px">
+    <a href="Portfolio.dc.html" data-reveal style="text-decoration:none;color:inherit;border:1px solid rgba(242,239,233,.12);padding:clamp(36px,4vw,52px);display:flex;flex-direction:column;gap:16px;transition:border-color .4s ease,background .4s ease" style-hover="border-color:rgba(201,162,75,.45);background:rgba(255,255,255,.02)">
+      <span class="m-micro" style="font-size:9.5px;letter-spacing:.36em;color:rgba(242,239,233,.45);font-weight:500">THE PROOF</span>
+      <span style="font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,36px);font-weight:500;line-height:1.15">Twenty-five years of delivered work</span>
+      <span style="font-size:10px;letter-spacing:.28em;color:#C9A24B;font-weight:600;margin-top:8px">VIEW THE PORTFOLIO →</span>
+    </a>
+    <a href="Developments.dc.html" data-reveal data-reveal-delay="120" style="text-decoration:none;color:inherit;border:1px solid rgba(201,162,75,.4);background:rgba(201,162,75,.04);padding:clamp(36px,4vw,52px);display:flex;flex-direction:column;gap:16px;transition:box-shadow .4s ease" style-hover="box-shadow:0 0 80px rgba(201,162,75,.12)">
+      <span class="m-micro" style="font-size:9.5px;letter-spacing:.36em;color:rgba(201,162,75,.7);font-weight:500">THE NEW CHAPTER</span>
+      <span style="font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,36px);font-weight:500;line-height:1.15;color:#C9A24B">The developer&rsquo;s chapter begins</span>
+      <span style="font-size:10px;letter-spacing:.28em;color:#C9A24B;font-weight:600;margin-top:8px">EXPLORE DEVELOPMENTS →</span>
+    </a>
+  </div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,480px"></dc-import>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animations&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
+class Component extends DCLogic {
+  componentDidMount() {
+    if (this.props.animations ?? true) {
+      import('./fx.js').then((m) => m.initFX(document)).catch(() => {});
+    }
+    this._initWipe();
+    this._initJourney();
+  }
+
+  _initJourney() {
+    const wrap = document.getElementById('nb-journey');
+    if (!wrap || wrap.__wired) return;
+    wrap.__wired = 1;
+    const inner = document.getElementById('nb-j-inner');
+    const yearEl = document.getElementById('nb-j-year');
+    const labEl = document.getElementById('nb-j-label');
+    const progEl = document.getElementById('nb-j-prog');
+    const countEl = document.getElementById('nb-j-count');
+    const blocks = Array.from(wrap.querySelectorAll('[data-j-block]'));
+    if (!blocks.length || !yearEl) return;
+    let cur = 0;
+    let timer = null;
+    const upd = () => {
+      const mid = window.innerHeight * 0.42;
+      let idx = 0;
+      for (let i = 0; i < blocks.length; i++) {
+        if (blocks[i].getBoundingClientRect().top <= mid) idx = i;
+      }
+      if (idx === cur) return;
+      cur = idx;
+      if (progEl) progEl.style.transform = 'scaleX(' + ((idx + 1) / blocks.length).toFixed(3) + ')';
+      if (inner) { inner.style.opacity = '0'; inner.style.transform = 'translateY(8px)'; }
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const b = blocks[idx];
+        yearEl.textContent = b.getAttribute('data-year') || '';
+        yearEl.style.color = idx === blocks.length - 1 ? '#C9A24B' : '#F2EFE9';
+        if (labEl) labEl.textContent = b.getAttribute('data-label') || '';
+        if (countEl) countEl.textContent = String(idx + 1).padStart(2, '0');
+        if (inner) { inner.style.opacity = '1'; inner.style.transform = 'translateY(0)'; }
+      }, 200);
+    };
+    if (progEl) progEl.style.transform = 'scaleX(' + (1 / blocks.length).toFixed(3) + ')';
+    window.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd, { passive: true });
+    upd();
+  }
+
+  _initWipe() {
+    const track = document.getElementById('nb-wipe-track');
+    if (!track || track.__wired) return;
+    track.__wired = 1;
+    const top = document.getElementById('nb-wipe-top');
+    const thenL = document.getElementById('nb-then');
+    const nowL = document.getElementById('nb-now');
+    const content = document.getElementById('nb-wipe-content');
+    const hint = document.getElementById('nb-wipe-hint');
+    if (!top) return;
+    const upd = () => {
+      const r = track.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const total = r.height - vh;
+      const p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+      const wp = Math.min(1, p / 0.62); // wipe completes at 62% — the rest is a held dwell
+      const x = 100 - wp * 114;
+      const mask = 'linear-gradient(90deg,transparent ' + x.toFixed(2) + '%,#000 ' + (x + 14).toFixed(2) + '%)';
+      top.style.webkitMaskImage = mask;
+      top.style.maskImage = mask;
+      if (thenL) thenL.style.opacity = String(Math.max(0.25, 1 - wp * 0.9).toFixed(3));
+      if (nowL) nowL.style.opacity = String(Math.min(1, 0.35 + wp * 0.75).toFixed(3));
+      if (hint) hint.style.opacity = String(Math.max(0, 1 - wp * 2.4).toFixed(3));
+      if (content) content.style.opacity = p < 0.92 ? '1' : String(Math.max(0, 1 - (p - 0.92) / 0.08).toFixed(3));
+    };
+    window.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd, { passive: true });
+    upd();
+  }
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
